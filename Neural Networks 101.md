@@ -1,4 +1,4 @@
-The purpose of this article is to serve as an introduction to understand what Neural Networks are and how they work, without all the heavy math, if you want something more advanced with fancy equations and what not, you should check the links at the end of the article (;
+The purpose of this article is to serve as an introduction to understand what Neural Networks are and how they work, without all the heavy math. If you want something more advanced with fancy equations and what not, you should check the links at the end of the article (;
 
 So, let's start from the basics
 

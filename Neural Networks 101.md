@@ -95,7 +95,7 @@ The CEC consists of self-connected neuron (we'll call it *memory cell*), with a 
 
 #### Gates
 
-There are architectures that not only use neurons make connections between each other, but also to regulate the information that flows through those connections, those architectures are called **second order neural networks**. 
+There are architectures that not only use neurons to make connections between each other, but also to regulate the information that flows through those connections, those architectures are called **second order neural networks**. 
 
 One way to protect the memory cells from noisy inputs and injected errors is to use gates to scale the connections between the memory cell and the input/output layers:
 

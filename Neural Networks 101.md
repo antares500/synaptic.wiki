@@ -43,7 +43,7 @@ A neural network learns by training. The algorithm used to do this is called **b
 
 #### But how does the backpropagation work?
 
-This algorithm adjusts the weights using [Gradient Descent](http://en.wikipedia.org/wiki/Gradient_descent) calculation. Let's say we graphic the relationship between a certain weight and the error in the network's output:
+This algorithm adjusts the weights using [Gradient Descent](http://en.wikipedia.org/wiki/Gradient_descent) calculation. Let's say we make a graphic of the relationship between a certain weight and the error in the network's output:
 
 ![](http://i.imgur.com/6VZeBpn.png)
 

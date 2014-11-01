@@ -55,7 +55,7 @@ To calculate the gradient (slope) and adjust the weights we use the Delta (δ) R
 
 #### Delta Rule
 
-For the output layer (θ) the deltas are computed using the *injected error* (difference between the netowrks output and the ideal or target output).
+For the output layer (θ) the deltas are computed using the *injected error* (difference between the network's output and the ideal or target output).
 
 ![](http://latex.codecogs.com/gif.latex?E_%5CTheta%20%3D%20t%20-%20y_%5CTheta)
 

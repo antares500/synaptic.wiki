@@ -101,7 +101,7 @@ One way to protect the memory cells from noisy inputs and injected errors is to 
 
 ![](http://www.willamette.edu/~gorr/classes/cs449/figs/lstm.gif)
 
-This was the how the [Long Short-Term Memory](http://en.wikipedia.org/wiki/Long_short_term_memory) network architecture started. LSTM is an architecture well-suited to learn from experience to classify, process and predict time series when there are very long time lags of unknown size between important events. 
+This was how the [Long Short-Term Memory](http://en.wikipedia.org/wiki/Long_short_term_memory) network architecture started. LSTM is an architecture well-suited to learn from experience to classify, process and predict time series when there are very long time lags of unknown size between important events. 
 
 Since it's conception it has been improved with a third gate, called the Forget Gate, which regulates the memory cell's self-connection, deciding how much of the error should be memorized and when to forget, by scaling the feedback from the cell state after each time-step. This protects the state from diverging and collapsing.
 
@@ -113,4 +113,4 @@ The math for the Recurrent and Second Order Neural Networks is a bit more compli
 
 ## That's it
 
-Now you are ready to start your journey to become a Neural Network master, you could start by checking Synaptic's [demos](http://github.com/cazala/synaptic#demos) and [documentation](http://github.com/cazala/synaptic#documentation), taking a look at the [source code](https://github.com/cazala/synaptic/blob/master/lib/synaptic.js), or reading this [paper](http://www.overcomplete.net/papers/nn2012.pdf).
+Now you are ready to start your journey to become a Neural Network master, you could start by checking Synaptic's [demos](http://github.com/cazala/synaptic#demos) and [documentation](http://github.com/cazala/synaptic#documentation), taking a look at the [source code](https://github.com/cazala/synaptic/tree/master/src), or reading this [paper](http://www.overcomplete.net/papers/nn2012.pdf).

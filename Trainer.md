@@ -1,5 +1,3 @@
-##Trainer
-
 The `Trainer` makes it easier to train any set to any network, no matter its architecture. To create a trainer you just have to provide a `Network` to train.
 
 `var trainer = new Trainer(myNetwork);`

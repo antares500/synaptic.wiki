@@ -10,7 +10,7 @@ If you have no prior knowledge about Neural Networks, you should start by [readi
 - [Paint an Image](http://synaptic.juancazala.com/paint.html)
 - [Read from Wikipedia](http://synaptic.juancazala.com/wiki.html)
 
-### Documentation
+#### Documentation
 
 - [Neurons](https://github.com/cazala/synaptic/wiki/Neurons/)
 - [Layers](https://github.com/cazala/synaptic/wiki/Layers/)

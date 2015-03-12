@@ -46,7 +46,7 @@ trainer.train(trainingSet,{
 
 #####options
 
-- **rate**: learning rate to train the network.
+- **rate**: learning rate to train the network. It can be a static rate (just a number) or dynamic (an array of numbers, which will transition from one to the next one according to the number of iterations).
 - **iterations**: maximum number of iterations
 - **error**: minimum error
 - **shuffle**: if true, the training set is shuffled after every iteration, this is useful for training data sequences which order is not meaningful to networks with context memory, like LSTM's.

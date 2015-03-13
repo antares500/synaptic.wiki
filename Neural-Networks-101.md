@@ -89,7 +89,7 @@ Neurons in these networks have self-connections (with a fixed weight of 1) that 
 
 This extra input of the past activation gives the network some context information that helps it to produce a better output on certain tasks. This kind of networks prove to be very efficient in sequence prediction tasks, although they can't remember relevant information for many steps in the past.
 
-#### Constant Error Carrousel 
+#### Constant Error Carousel 
 
 The CEC consists of self-connected neuron (we'll call it *memory cell*), with a **linear activation** function. This helps the error to persist for longer time, fixing the fading gradient problem from Recurrent Neural Networks that scaled the error on each activation due to the derivation of the squashing function, making it exponentially decrease or diverge while it **travels backwards through time and space**. That's sounds *so cool*.
 

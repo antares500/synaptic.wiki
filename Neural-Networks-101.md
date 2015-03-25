@@ -113,4 +113,4 @@ The math for the Recurrent and Second Order Neural Networks is a bit more compli
 
 ## That's it
 
-Now you are ready to start your journey to become a Neural Network master, you could start by checking Synaptic's [demos](http://github.com/cazala/synaptic#demos) and [documentation](http://github.com/cazala/synaptic#documentation), taking a look at the [source code](https://github.com/cazala/synaptic/tree/master/src), or reading this [paper](http://www.overcomplete.net/papers/nn2012.pdf).
+Now you are ready to start your journey to become a Neural Network master, you could start by checking Synaptic's [demos](http://github.com/cazala/synaptic#demos) and [documentation](https://github.com/cazala/synaptic/wiki#documentation), taking a look at the [source code](https://github.com/cazala/synaptic/tree/master/src), or reading this [paper](http://www.overcomplete.net/papers/nn2012.pdf).

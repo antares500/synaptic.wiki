@@ -13,13 +13,13 @@ Artificial neurons look more like this:
 ![Artificial Neuron](http://i.imgur.com/d6T7K93.png "Artificial Neuron")
 
 
-As you can see they have several inputs, for each input there's a weight (the weight of that specific connection). When the artificial neuron activates, it computes it's state, by adding all the incoming inputs multiplied by its corresponding connection weight. But neurons always have one extra input, the **bias**, which is always 1, and has it's own connection weight. This makes sure that even when all the inputs are none (all 0's) there's gonna be an activation in the neuron.
+As you can see they have several inputs, for each input there's a weight (the weight of that specific connection). When the artificial neuron activates, it computes its state, by adding all the incoming inputs multiplied by its corresponding connection weight. But neurons always have one extra input, the **bias**, which is always 1, and has its own connection weight. This makes sure that even when all the inputs are none (all 0s) there's gonna be an activation in the neuron.
 
 ![](http://latex.codecogs.com/gif.latex?s_j%20%3D%20%5Csum_%7Bi%7D%20w_%7Bij%7D.y_%7Bi%7D)
 
-*being y_i all the inputs (bias included)*
+*where y_i is all the inputs (bias included)*
 
-After computing it's state, the neuron passes it thru it's activation function, which normalizes the result (normally between 0-1).
+After computing its state, the neuron passes it thru its activation function, which normalizes the result (normally between 0-1).
 
 ![](http://latex.codecogs.com/gif.latex?y_j%20%3D%20f_j%28S_j%29)
 
@@ -31,15 +31,15 @@ The activation function is usually a sigmoid function, either a [Logistic](http:
 
 ## Feed-forward Network
 
-This is the simplest architecture, it consist of organizing the neurons in layers, and connecting all the neuron in one layer to all the neurons in the next one, so the output of every layer (of every neuron in that layer) becomes the input for the next layer.
+This is the simplest architecture, it consists of organizing the neurons in layers, and connecting all the neurons in one layer to all the neurons in the next one, so the output of every layer (which is the output of every neuron in that layer) becomes the input for the next layer.
 
 ![Feed-forward Network](http://i.imgur.com/3u9ORal.jpg?1)
 
-The first layer (input layer) get's its inputs from the environment, it activates, and its output serves as an input for the next layer, this process is repeated until reaching the final layer (output layer).
+The first layer (input layer) receives its inputs from the environment, activates, and its output serves as an input for the next layer. This process is repeated until reaching the final layer (output layer).
 
 #### So how does a Neural Network learn?
 
-A neural network learns by training. The algorithm used to do this is called **backpropagation**. After giving the network an input, it will produce an output, the next step is to teach the network what should have been the correct output for that input (the ideal output). The network will take this ideal output and start adjusting the weights to produce a more accurate output next time, starting from the output layer and going backwards until reaching the input layer. So next time we show that same input to the network, it's going to give an output closer to that ideal one that we trained it to output. This process is repeated for many iterations until we consider the error between the ideal output and the one outputted by the network is small enough.
+A neural network learns by training. The algorithm used to do this is called **backpropagation**. After giving the network an input, it will produce an output, the next step is to teach the network what should have been the correct output for that input (the ideal output). The network will take this ideal output and start adjusting the weights to produce a more accurate output next time, starting from the output layer and going backwards until reaching the input layer. So next time we show that same input to the network, it's going to give an output closer to that ideal one that we trained it to output. This process is repeated for many iterations until we consider the error between the ideal output and the one output by the network to be small enough.
 
 #### But how does the backpropagation work?
 
@@ -61,11 +61,11 @@ For the output layer (θ) the deltas are computed using the *injected error* (di
 
 ![](http://latex.codecogs.com/gif.latex?%5Cdelta%20_%5CTheta%20%3D%20E_%5CTheta%20.f%27%28s_%5CTheta%20%29)
 
-*being f' the derivative of the [activation function](#activation-function)*
+*where f' is the derivative of the [activation function](#activation-function)*
 
 The error is propagated backwards through the network until the input layer is reached.
 
-Each layer uses the δ's from the previously calculated layer to compute it's own δ
+Each layer uses the δs from the previously calculated layer to compute its own δ
 
 ![](http://latex.codecogs.com/gif.latex?E_j%20%3D%20%5Csum%20%5Cdelta%20_k%20w_k_j)
 
@@ -79,7 +79,7 @@ Now we can update the weight using the backpropagation algorithm:
 
 ![](http://latex.codecogs.com/gif.latex?%5CDelta%20w_i_j%20%3D%20%5Cvarepsilon%20%5Cfrac%7B%5Cpartial%20E_j%7D%7B%5Cpartial%20w_i_j%7D)
 
-*being ε the learning rate*
+*where ε is the learning rate*
 
 ## Recurrent Neural Networks 
 
@@ -91,7 +91,7 @@ This extra input of the past activation gives the network some context informati
 
 #### Constant Error Carousel 
 
-The CEC consists of self-connected neuron (we'll call it *memory cell*), with a **linear activation** function. This helps the error to persist for longer time, fixing the fading gradient problem from Recurrent Neural Networks that scaled the error on each activation due to the derivation of the squashing function, making it exponentially decrease or diverge while it **travels backwards through time and space**. That's sounds *so cool*.
+The CEC consists of self-connected neuron (we'll call it *memory cell*), with a **linear activation** function. This helps the error to persist for longer time, fixing the fading gradient problem from Recurrent Neural Networks that scaled the error on each activation due to the derivation of the squashing function, making it exponentially decrease or diverge while it **travels backwards through time and space**. That sounds *so cool*.
 
 #### Gates
 
@@ -103,7 +103,7 @@ One way to protect the memory cells from noisy inputs and injected errors is to 
 
 This was how the [Long Short-Term Memory](http://en.wikipedia.org/wiki/Long_short_term_memory) network architecture started. LSTM is an architecture well-suited to learn from experience to classify, process and predict time series when there are very long time lags of unknown size between important events. 
 
-Since it's conception it has been improved with a third gate, called the Forget Gate, which regulates the memory cell's self-connection, deciding how much of the error should be memorized and when to forget, by scaling the feedback from the cell state after each time-step. This protects the state from diverging and collapsing.
+Since its conception it has been improved with a third gate, called the Forget Gate, which regulates the memory cell's self-connection, deciding how much of the error should be memorized and when to forget, by scaling the feedback from the cell state after each time-step. This protects the state from diverging and collapsing.
 
 LSTM has been also augmented with peephole connections from the memory cell to all of its gates, this improves their performance since they have information about the cell they are protecting. The actual LSTM architecture looks like this:
 

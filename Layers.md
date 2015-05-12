@@ -4,7 +4,8 @@ To create a layer you just have to specify its size (the number of neurons in th
 
 `var myLayer = new Layer(5);`
 
-#####project
+project
+=======
 
 A layer can project a connection to another layer. You have to provide the layer that you want to connect to and the `connectionType`:
 
@@ -27,7 +28,8 @@ If not specified, the connection type is always `Layer.connectionType.ALL_TO_ALL
 
 The method **project** returns a `LayerConnection` object, that can be gated by another layer.
 
-#####gate
+gate
+====
 
 A layer can gate a connection between two other layers, or a layers's self-connection.
 
@@ -45,7 +47,8 @@ There are three `gateType`'s:
 - `Layer.gateType.OUTPUT_GATE`: If layer C is gating connections between layer A and B, all the neurons from C gate all the output connections from A.
 - `Layer.gateType.ONE_TO_ONE`: If layer C is gating connections between layer A and B, each neuron from C gates one connection from A to B. This is useful for gating self-connected layers. To use this kind of gateType, A, B and C must be the same size.
 
-#####activate
+activate
+========
 
 When a layer activates, it just activates all the neurons in that layer in order, and returns an array with the outputs. It accepts an array of activations as parameter (for input layers):
 
@@ -58,7 +61,8 @@ A.activate([1,0,1,0,1]); // [1,0,1,0,1]
 B.activate(); // [0.3280457, 0.83243247, 0.5320423]
 ```
 
-#####propagate
+propagate
+=========
 
 After an activation, you can teach the layer what should have been the correct output (a.k.a. train). This is done by backpropagating the error.
 To use the **propagate** method you have to provide a learning rate, and a target value (array of floats between 0 and 1).
@@ -87,7 +91,7 @@ A.activate([1,0,1,0,1]);
 B.activate(); // [0.004606949693864496, 0.004606763721459169]
 ```
 
-#####squashing function and bias
+####squashing function and bias
 
 You can set the squashing function and bias of all the neurons in a layer by using the method **set**:
 
@@ -98,6 +102,7 @@ myLayer.set({
 })
 ```
 
-#####neurons
+neurons
+=======
 
 The method `neurons()` return an array with all the neurons in the layer, in activation order.

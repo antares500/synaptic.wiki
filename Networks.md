@@ -14,7 +14,8 @@ var myNetwork = new Network({
 	output: outputLayer
 });
 ```
-#####project
+project
+=======
 
 A network can project a connection to another, or gate a connection between two others networks in the same way [Layers](http://github.com/cazala/synaptic#layer) do.
 You have to provide the network that you want to connect to and the `connectionType`:
@@ -28,14 +29,16 @@ myNetwork.project(otherNetwork, Layer.connectionType.ALL_TO_ALL);
 ```
 
 There are two `connectionType`'s:
-- Layer.connectionType.ALL_TO_ALL
-- Layer.connectionType.ONE_TO_ONE
+- `Layer.connectionType.ALL_TO_ALL`: It connects every neuron from layer A, to every neuron in layer B. 
+- `Layer.connectionType.ONE_TO_ONE`: It connects each neuron from layer A, to one neuron in layer B. Both layers must be the **same size** in order to work.
+- `Layer.connectionType.ALL_TO_ELSE`: Useful only in self-connections. It connects every neuron from a layer to all the other neurons in that same layer, except with itself. If this `connectionType` is used in a connection between different layers, it produces the same result as `ALL_TO_ALL`.
 
-If not specified, the connection type is always `Layer.connectionType.ALL_TO_ALL.`If you make a one-to-one connection, both layers must have **the same size**.
+If not specified, the connection type is always `Layer.connectionType.ALL_TO_ALL`.
 
 The method **project** returns a `LayerConnection` object, that can be gated by another network or layer.
 
-#####gate
+gate
+====
 
 A Network can gate a connection between two other Networks or Layers, or a Layers's self-connection.
 
@@ -51,7 +54,8 @@ There are three `gateType`'s:
 
 - Layer.gateType.ONE_TO_ONE: If network C is gating connections between network A and B, each neuron from C's output layer gates one connection from A's output layer to B's input layer. To use this kind of gateType, A's output layer, B's input layer and C's output layer must be the same size.
 
-#####activate
+activate
+========
 
 When a network is activated, an input must be provided to activate the input layer, then all the hidden layers are activated in order, and finally the output layer is activated and its activation is returned.
 
@@ -72,7 +76,8 @@ var myNetwork = new Network({
 myNetwork.activate([1,0,1,0]); // [0.5200553602396137, 0.4792707231811006]
 ```
 
-#####propagate
+propagate
+=========
 
 You can provide a target value and a learning rate to a network and backpropagate the error from the output layer to all the hidden layers in reverse order until reaching the input layer. For example, this is how you train a network how to solve an XOR:
 
@@ -120,7 +125,8 @@ myNetwork.activate([1,0]); // [0.9871822457132193]
 myNetwork.activate([1,1]); // [0.012950087641929467]
 ```
 
-#####optimize
+optimize
+========
 
 Networks get optimized automatically on the fly after its first activation, if you print in the console the `activate` or `propagate` methods of your Network instance after activating it, it will look something like this:
 
@@ -143,11 +149,13 @@ F[1] = input[0];
 
 This improves the performance of the network dramatically.
 
-#####extend
+extend
+======
 
 You can see how to extend a network in the [Examples](http://github.com/cazala/synaptic#examples) section.
 
-#####toJSON/fromJSON
+toJSON/fromJSON
+===============
 
 Networks can be stored as JSON's and then restored back:
 
@@ -156,7 +164,8 @@ var exported = myNetwork.toJSON();
 var imported = Network.fromJSON(exported);
 ```
 
-#####worker
+worker
+======
 
 The network can be converted into a WebWorker. This feature doesn't work in node.js, and it's not supported on every browser (it must support Blob).
 
@@ -260,7 +269,8 @@ var iterations = 0;
 activateWorker(trainingSet[index].input);
 ```
 
-#####standalone
+standalone
+==========
 
 The network can be exported to a single javascript Function. This can be useful when your network is already trained and you just need to use it, since the standalone functions is just one javascript function with an array and operations within, with no dependencies on Synaptic or any other library.
 
@@ -284,7 +294,8 @@ myNetwork.activate([1,0,1,0]); 	// [0.5466397925108878, 0.5121246668637663]
 standalone([1,0,1,0]);	 // [0.5466397925108878, 0.5121246668637663]
 ```
 
-#####clone
+clone
+=====
 
 A network can be cloned to a completely new instance, with the same connections and traces.
 
@@ -308,11 +319,13 @@ myNetwork.activate([1,0,1,0]); 	// [0.5466397925108878, 0.5121246668637663]
 clone.activate([1,0,1,0]);	 // [0.5466397925108878, 0.5121246668637663]
 ```
 
-#####neurons
+neurons
+=======
 
 The method `neurons()` return an array with all the neurons in the network, in activation order.
 
-#####set
+set
+===
 
 The method `set(layers)` receives an object with layers in the same format as the constructor of `Network` and sets them as the layers of the Network, this is useful when you are extending the `Network` class to create your own architectures. See the [examples](http://github.com/cazala/synaptic#examples) section.
 

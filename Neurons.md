@@ -1,7 +1,8 @@
 Neurons are the basic unit of the neural network. They can be connected together, or used to gate connections between other neurons. 
 A Neuron can perform basically 4 operations: project connections, gate connections, activate and propagate.
 
-#####project
+project
+=======
 
 A neuron can project a connection to another neuron (i.e. connect neuron A with neuron B).
 Here is how it's done:
@@ -18,7 +19,8 @@ Neurons can also self-connect:
 
 The method **project** returns a `Connection` object, that can be gated by another neuron.
 
-#####gate
+gate
+====
 
 A neuron can gate a connection between two neurons, or a neuron's self-connection. This allows you to create [second order neural network](http://en.wikipedia.org/wiki/Recurrent_neural_network#Second_Order_Recurrent_Neural_Network) architectures.
 
@@ -32,7 +34,8 @@ C.gate(connection); // now C gates the connection between A and B
 ```
 
 
-#####activate
+activate
+========
 
 When a neuron activates, it computes it's state from all its input connections and squashes it using its activation function, and returns the output (activation).
 You can provide the activation as a parameter (useful for neurons in the input layer. it has to be a float between 0 and 1). For example:
@@ -47,7 +50,8 @@ B.activate(); // 0.3244554645
 ```
 
 
-#####propagate
+propagate
+=========
 
 After an activation, you can teach the neuron what should have been the correct output (a.k.a. train). This is done by backpropagating the error.
 To use the **propagate** method you have to provide a learning rate, and a target value (float between 0 and 1).
@@ -76,7 +80,7 @@ A.activate(1);
 B.activate(); // 0.006540565760853365
 ```
 
-#####squashing function and bias
+####squashing function and bias
 
 By default, a neuron uses a [Logistic Sigmoid](http://en.wikipedia.org/wiki/Logistic_function) as its squashing/activation function, and a random bias. 
 You can change those properties the following way:

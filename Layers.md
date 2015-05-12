@@ -19,10 +19,11 @@ Layers can also self-connect:
 `A.project(A, Layer.connectionType.ONE_TO_ONE);`
 
 There are two `connectionType`'s:
-- Layer.connectionType.ALL_TO_ALL
-- Layer.connectionType.ONE_TO_ONE
+- `Layer.connectionType.ALL_TO_ALL`: It connects every neuron from layer A, to every neuron in layer B. 
+- `Layer.connectionType.ONE_TO_ONE`: It connects each neuron from layer A, to one neuron in layer B. Both layers must be the **same size** in order to work.
+- `Layer.connectionType.ALL_TO_ELSE`: Useful only in self-connections. It connects every neuron from a layer to all the other neurons in that same layer, except with itself. If this `connectionType` is used in a connection between different layers, it produces the same result as `ALL_TO_ALL`.
 
-If not specified, the connection type is always `Layer.connectionType.ALL_TO_ALL.`If you make a one-to-one connection, both layers must have **the same size**.
+If not specified, the connection type is always `Layer.connectionType.ALL_TO_ALL`.
 
 The method **project** returns a `LayerConnection` object, that can be gated by another layer.
 
@@ -40,9 +41,9 @@ C.gate(connection, Layer.gateType.INPUT_GATE); // now C gates the connection bet
 ```
 
 There are three `gateType`'s:
-- Layer.gateType.INPUT_GATE: If layer C is gating connections between layer A and B, all the neurons from C gate all the input connections to B.
-- Layer.gateType.OUTPUT_GATE: If layer C is gating connections between layer A and B, all the neurons from C gate all the output connections from A.
-- Layer.gateType.ONE_TO_ONE: If layer C is gating connections between layer A and B, each neuron from C gates one connection from A to B. This is useful for gating self-connected layers. To use this kind of gateType, A, B and C must be the same size.
+- `Layer.gateType.INPUT_GATE`: If layer C is gating connections between layer A and B, all the neurons from C gate all the input connections to B.
+- `Layer.gateType.OUTPUT_GATE`: If layer C is gating connections between layer A and B, all the neurons from C gate all the output connections from A.
+- `Layer.gateType.ONE_TO_ONE`: If layer C is gating connections between layer A and B, each neuron from C gates one connection from A to B. This is useful for gating self-connected layers. To use this kind of gateType, A, B and C must be the same size.
 
 #####activate
 

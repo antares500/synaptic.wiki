@@ -4,7 +4,8 @@ The `Trainer` makes it easier to train any set to any network, no matter its arc
 
 The trainer also contains built-in tasks to test the performance of your network.
 
-#####train
+train
+=====
 
 This method allows you to train any training set to a `Network`, the training set must be an `Array` containing object with an **input** and **output** properties, for example, this is how you train an XOR to a network using a trainer:
 
@@ -44,7 +45,7 @@ trainer.train(trainingSet,{
 });
 ```
 
-#####options
+####options
 
 - **rate**: learning rate to train the network. It can be a static rate (just a number) or dynamic (an array of numbers, which will transition from one to the next one according to the number of iterations).
 - **iterations**: maximum number of iterations
@@ -68,7 +69,8 @@ schedule: {
 
 When the training is done this method returns an object with the error, the iterations, and the elapsed time of the training.
 
-#####workerTrain
+workerTrain
+===========
 
 This method works the same way as train, but it uses a WebWorker so the training doesn't affect the user interface (a really long training using the `train` method might freeze the UI on the browser, but that doesn't happend using `workerTrain`). This method doesn't work in *node.js*, and it might not work on every browser (it has to support `Blob` and `WebWorker`'s).
 
@@ -106,7 +108,8 @@ myTrainer.workerTrain(trainingSet, callback);
 ```
 
 
-#####XOR
+XOR
+===
 
 This method trains an XOR to the network, is useful when you are experimenting with different architectures and you want to test and compare their performances:
 
@@ -115,7 +118,8 @@ var trainer = new Trainer(myNetwork);
 trainer.XOR(); // {error: 0.004999821588193305, iterations: 21333, time: 111}
 ```
 
-#####DSR
+DSR
+===
 
 This method trains the network to complete a [Discrete Sequence Recall](http://synaptic.juancazala.com/dsr.html), which is a task for testing context memory in neural networks.
 
@@ -129,7 +133,8 @@ trainer.DSR({
 ```
 
 
-#####ERG
+ERG
+===
 
 This method trains the network to pass an [Embedded Reber Grammar](http://www.willamette.edu/~gorr/classes/cs449/reber.html) test.
 

@@ -51,7 +51,7 @@ trainer.train(trainingSet,{
 - **iterations**: maximum number of iterations
 - **error**: minimum error
 - **shuffle**: if true, the training set is shuffled after every iteration, this is useful for training data sequences which order is not meaningful to networks with context memory, like LSTM's.
-- **cost**: you can set what cost function to use for the training, there are two built-in cost functions (Trainer.cost.CROSS_ENTROPY and Trainer.cost.MSE) to choose from cross-entropy or mean squared error. You can also use you own cost function(targetValues, outputValues).
+- **cost**: you can set what cost function to use for the training, there are two built-in cost functions (`Trainer.cost.CROSS_ENTROPY`, `Trainer.cost.MSE` and `Trainer.cost.BINARY`) to choose from cross-entropy or mean squared error. You can also use you own cost function(targetValues, outputValues).
 - **log**: this commands the trainer to console.log the error and iterations every X number of iterations.
 - **schedule**: you can create custom scheduled tasks that will be executed every X number of iterations. It can be used to create custom logs, or to compute analytics based on the data passed to the task (`data` object includes `error`, `iterations` and the current learning `rate`). If the returned value of the task is `true`, the training will be aborted. This can be used to create special conditions to stop the training (i.e. if the error starts to increase).
 
@@ -107,6 +107,10 @@ var callback = function(result){
 myTrainer.workerTrain(trainingSet, callback);
 ```
 
+test
+====
+
+This method accepts the same arguments as `train(dataSet, options)`. It will iterate over the dataSet, activating the network. It returns the elapsed time and the error (by default, the MSE, but you can specify the cost function in the `options`, same way as in `train()`).
 
 XOR
 ===
@@ -139,3 +143,9 @@ ERG
 This method trains the network to pass an [Embedded Reber Grammar](http://www.willamette.edu/~gorr/classes/cs449/reber.html) test.
 
 `trainer.ERG();`
+
+
+timingTask
+==========
+
+This test challenges the network to complete a [timing task](https://github.com/cazala/synaptic/issues/30#issuecomment-97624779).

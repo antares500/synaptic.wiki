@@ -125,7 +125,7 @@ trainer.XOR(); // {error: 0.004999821588193305, iterations: 21333, time: 111}
 DSR
 ===
 
-This method trains the network to complete a [Discrete Sequence Recall](http://synaptic.juancazala.com/dsr.html), which is a task for testing context memory in neural networks.
+This method trains the network to complete a [Discrete Sequence Recall](http://synaptic.juancazala.com/#/dsr), which is a task for testing context memory in neural networks.
 
 ```
 trainer.DSR({

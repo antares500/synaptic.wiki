@@ -16,5 +16,5 @@ If you have no prior knowledge about Neural Networks, you should start by [readi
 - [Neurons](https://github.com/cazala/synaptic/wiki/Neurons/)
 - [Layers](https://github.com/cazala/synaptic/wiki/Layers/)
 - [Networks](https://github.com/cazala/synaptic/wiki/Networks/)
-- [Trainer](https://github.com/cazala/synaptic/wiki/Trainer/)
 - [Architect](https://github.com/cazala/synaptic/wiki/Architect/)
+- [Trainer](https://github.com/cazala/synaptic/wiki/Trainer/)

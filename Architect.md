@@ -52,7 +52,7 @@ var myLiquidStateMachine = new Architect.Liquid(input, pool, output, connections
 Hopfield
 ========
 
-The [Hopfield](http://en.wikipedia.org/wiki/Hopfield_network) architecture serves as content-addressable memory. They are trained to remember patterns and then when feeding new patterns to the network it returns the most most similar one from the patterns it was trained to remember.
+The [Hopfield](http://en.wikipedia.org/wiki/Hopfield_network) architecture serves as content-addressable memory. They are trained to remember patterns and then when feeding new patterns to the network it returns the most similar one from the patterns it was trained to remember.
 
 ```
 var hopfield = new Architect.Hopfield(10) // create a network for 10-bit patterns

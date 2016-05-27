@@ -48,7 +48,7 @@ C.gate(connection, Layer.gateType.INPUT_GATE); // now C's output layer gates the
 ```
 
 There are three `gateType`'s:
-- Layer.gateType.INPUT_GATE: If netowork C is gating connections between network A and B, all the neurons from C's output layer gate all the input connections to B's input layer.
+- Layer.gateType.INPUT_GATE: If network C is gating connections between network A and B, all the neurons from C's output layer gate all the input connections to B's input layer.
 
 - Layer.gateType.OUTPUT_GATE: If network C is gating connections between network A and B, all the neurons from C's output layer gate all the output connections from A's output layer.
 

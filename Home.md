@@ -27,4 +27,4 @@ You may also want to take a look at [this article](http://www.kdnuggets.com/2016
 
 - [Machine Learning with Node.js](https://www.youtube.com/watch?v=M5glN6XjDv8)  
   An introduction to neural networks on the basis of synaptic.  
-  Also covering how to check the performance of the algorithm and how to tackle the error rate.
+  Also covering how to check the performance of the algorithm and how to tackle the error rate. [PDF slides](https://slidrio-decks.global.ssl.fastly.net/713/original.pdf?1461414713)

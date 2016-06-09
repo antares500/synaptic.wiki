@@ -5,6 +5,7 @@ If you have no prior knowledge about Neural Networks, you should start by [readi
 If you want a practical example on how to feed data to a neural network, then take a look at [this article](https://github.com/cazala/synaptic/wiki/Normalization-101).
 
 You may also want to take a look at [this article](http://blog.webkid.io/neural-networks-in-javascript/).
+For a comparison of a handful of different JavaScript ANN libraries, see [this](http://haileyfoster.com/Neural-Networks/)
 
 ####Demos
 

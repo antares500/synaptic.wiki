@@ -19,7 +19,7 @@ As you can see they have several inputs, for each input there's a weight (the we
 
 *where y_i is all the inputs (bias included)*
 
-After computing its state, the neuron passes it thru its activation function, which normalizes the result (normally between 0-1).
+After computing its state, the neuron passes it through its activation function, which normalizes the result (normally between 0-1).
 
 ![](http://latex.codecogs.com/gif.latex?y_j%20%3D%20f_j%28S_j%29)
 

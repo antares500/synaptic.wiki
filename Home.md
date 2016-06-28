@@ -1,31 +1,31 @@
-####Introduction
+####Introducción
 
-If you have no prior knowledge about Neural Networks, you should start by [reading this guide](https://github.com/cazala/synaptic/wiki/Neural-Networks-101).
+Si no tienes conocimiento previo acerca de redes neuronales, debes comenzar por [leer esta guía](https://github.com/cazala/synaptic/wiki/Neural-Networks-101).
 
-If you want a practical example on how to feed data to a neural network, then take a look at [this article](https://github.com/cazala/synaptic/wiki/Normalización-101).
+Si quieres un ejemplo práctico sobre cómo alimentar datos a una red neuronal, a continuación, echar un vistazo a [este artículo](https://github.com/cazala/synaptic/wiki/Normalización-101).
 
-You may also want to take a look at [this article](http://blog.webkid.io/neural-networks-in-javascript/).
-For a comparison of a handful of different JavaScript ANN libraries, see [this](http://haileyfoster.com/Neural-Networks/)
+También es posible que quieras echar un vistazo a [este artículo](http://blog.webkid.io/neural-networks-in-javascript/).
+Para una comparación de un puñado de diferentes bibliotecas JavaScript ANN, véase [esto](http://haileyfoster.com/Neural-Networks/)
 
-####Demos
+####Ejemplos
 
-- [Solve an XOR](http://synaptic.juancazala.com/#/xor)
-- [Discrete Sequence Recall Task](http://synaptic.juancazala.com/#/dsr)
-- [Learn Image Filters](http://synaptic.juancazala.com/#/image-filters)
-- [Paint an Image](http://synaptic.juancazala.com/#/paint-an-image)
-- [Self Organizing Map](http://synaptic.juancazala.com/#/self-organizing-map)
-- [Read from Wikipedia](http://synaptic.juancazala.com/#/wikipedia)
+- [Resolver un XOR](http://synaptic.juancazala.com/#/xor)
+- [Discreta secuencia de tareas Recall](http://synaptic.juancazala.com/#/dsr)
+- [Aprender filtros de imagen](http://synaptic.juancazala.com/#/image-filters)
+- [Pintar una imagen](http://synaptic.juancazala.com/#/paint-an-image)
+- [Mapa autoorganizado](http://synaptic.juancazala.com/#/self-organizing-map)
+- [Leer de Wikipedia](http://synaptic.juancazala.com/#/wikipedia)
 
-#### Documentation
+####Documentación
 
-- [Neurons](https://github.com/cazala/synaptic/wiki/Neurons/)
-- [Layers](https://github.com/cazala/synaptic/wiki/Layers/)
-- [Networks](https://github.com/cazala/synaptic/wiki/Networks/)
-- [Architect](https://github.com/cazala/synaptic/wiki/Architect/)
-- [Trainer](https://github.com/cazala/synaptic/wiki/Trainer/)
+- [Neuronas](https://github.com/cazala/synaptic/wiki/Neurons/)
+- [Capas](https://github.com/cazala/synaptic/wiki/Layers/)
+- [Redes](https://github.com/cazala/synaptic/wiki/Networks/)
+- [Arquitectura](https://github.com/cazala/synaptic/wiki/Architect/)
+- [Entrenador](https://github.com/cazala/synaptic/wiki/Trainer/)
 
-#### Talks
+####Negociaciones
 
-- [Machine Learning with Node.js](https://www.youtube.com/watch?v=M5glN6XjDv8)  
-  An introduction to neural networks on the basis of synaptic.  
-  Also covering how to check the performance of the algorithm and how to tackle the error rate. [PDF slides](https://slidrio-decks.global.ssl.fastly.net/713/original.pdf?1461414713)
+- [Aprendizaje automático con Node.js] (https://www.youtube.com/watch?v=M5glN6XjDv8)
+  Una introducción a las redes neuronales sobre la base de synaptic.
+  También cubre cómo comprobar el rendimiento del algoritmo y cómo hacer frente a la tasa de error. [Diapositivas PDF](https://slidrio-decks.global.ssl.fastly.net/713/original.pdf?1461414713)
